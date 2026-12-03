@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20App%20(v1.0)-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download DesignToCode" /></a>
+  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20App%20(v1.1)-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download DesignToCode" /></a>
 </p>
 
 ---
@@ -50,7 +50,7 @@ Final Year Project – **COMSATS University Islamabad, Wah Campus** (Session 202
 
 ## Download & Run
 
-1. Go to the **[Latest Release](https://github.com/arifmaryam771/DesignToCode-App/releases/latest)** and download `DesignToCode-v1.0.zip`.
+1. Go to the **[Latest Release](https://github.com/arifmaryam771/DesignToCode-App/releases/latest)** and download `DesignToCode-v1.1.zip`.
 2. Right-click the ZIP → **Properties** → tick **Unblock** → **OK**.
 3. Extract the ZIP to a folder (e.g. `C:\DesignToCode`).
 4. Double-click **DesignToCode.exe**. The first start can take a few seconds.
