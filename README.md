@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20App%20(v1.1)-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download DesignToCode" /></a>
+  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20App%20(v1.0)-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download DesignToCode" /></a>
 </p>
 
 ---
