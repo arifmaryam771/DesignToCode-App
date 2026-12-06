@@ -15,8 +15,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20App%20(v1.0)-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download DesignToCode" /></a>
+  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases/latest"><img src="https://img.shields.io/github/v/release/arifmaryam771/DesignToCode-App?label=Latest%20Release&color=2EA043" alt="Latest Release" /></a>
+  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases"><img src="https://img.shields.io/github/downloads/arifmaryam771/DesignToCode-App/total?label=Downloads&color=0078D4" alt="Downloads" /></a>
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?logo=windows&logoColor=white" alt="Platform" />
 </p>
+
+<p align="center">
+  <a href="https://github.com/arifmaryam771/DesignToCode-App/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20App-2EA043?style=for-the-badge&logo=windows&logoColor=white" alt="Download DesignToCode" /></a>
+</p>
+
+---
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Key Features](#key-features)
+- [Download & Run](#download--run)
+- [10-Stage Conversion Pipeline](#10-stage-conversion-pipeline)
+- [Technology Stack](#technology-stack)
 
 ---
 
@@ -50,10 +66,12 @@ Final Year Project – **COMSATS University Islamabad, Wah Campus** (Session 202
 
 ## Download & Run
 
-1. Go to the **[Latest Release](https://github.com/arifmaryam771/DesignToCode-App/releases/latest)** and download `DesignToCode-v1.1.zip`.
+1. Go to the **[Latest Release](https://github.com/arifmaryam771/DesignToCode-App/releases/latest)** and download the `DesignToCode-vX.X.zip` file under **Assets**.
 2. Right-click the ZIP → **Properties** → tick **Unblock** → **OK**.
 3. Extract the ZIP to a folder (e.g. `C:\DesignToCode`).
 4. Double-click **DesignToCode.exe**. The first start can take a few seconds.
+
+> **Note:** If Windows SmartScreen shows *"Windows protected your PC"*, click **More info → Run anyway**. This appears because the app is not code-signed.
 
 ### Requirements
 
